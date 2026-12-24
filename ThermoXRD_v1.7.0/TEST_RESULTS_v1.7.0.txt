@@ -1,0 +1,71 @@
+ThermoXRD automated regression test results — v1.7.0
+Public synthetic fixture suite; 48 application tests + 8 renamer tests.
+No native executable compilation or GUI end-to-end automation claimed.
+
+test_celsius_mixed_and_conversion (test_core.ThermoTests.test_celsius_mixed_and_conversion) ... ok
+test_export_formats_and_matrix (test_core.ThermoTests.test_export_formats_and_matrix) ... The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+ok
+test_interpolation (test_core.ThermoTests.test_interpolation) ... ok
+test_negative_mask (test_core.ThermoTests.test_negative_mask) ... ok
+test_palettes (test_core.ThermoTests.test_palettes) ... ok
+test_project_bytes (test_core.ThermoTests.test_project_bytes) ... ok
+test_synthetic_examples (test_core.ThermoTests.test_synthetic_examples) ... ok
+test_exact_profiles (test_lab_formats.LaboratoryFormats.test_exact_profiles) ... ok
+test_incomplete_gdf (test_lab_formats.LaboratoryFormats.test_incomplete_gdf) ... ok
+test_incomplete_pro (test_lab_formats.LaboratoryFormats.test_incomplete_pro) ... ok
+test_mixed_lab_and_synchrotron (test_lab_formats.LaboratoryFormats.test_mixed_lab_and_synchrotron) ... ok
+test_project_keeps_original_formats (test_lab_formats.LaboratoryFormats.test_project_keeps_original_formats) ... ok
+test_temperature_recognition (test_lab_formats.LaboratoryFormats.test_temperature_recognition) ... ok
+test_unassigned_single_pattern (test_lab_formats.LaboratoryFormats.test_unassigned_single_pattern) ... ok
+test_alignment_with_colorbar (test_linked_view.LinkedViewTests.test_alignment_with_colorbar) ... ok
+test_angstrom_mathtext (test_linked_view.LinkedViewTests.test_angstrom_mathtext) ... ok
+test_cascade_empty_and_exports (test_linked_view.LinkedViewTests.test_cascade_empty_and_exports) ... ok
+test_fast_artist_reuse_and_zoom (test_linked_view.LinkedViewTests.test_fast_artist_reuse_and_zoom) ... ok
+test_intensity_formats (test_linked_view.LinkedViewTests.test_intensity_formats) ... ok
+test_irregular_temperature_preview_and_mask (test_linked_view.LinkedViewTests.test_irregular_temperature_preview_and_mask) ... ok
+test_mouse_drag_selectors_offscreen (test_linked_view.LinkedViewTests.test_mouse_drag_selectors_offscreen) ... ok
+test_native_roi_cascade_waterfall (test_linked_view.LinkedViewTests.test_native_roi_cascade_waterfall) ... ok
+test_overview_exports (test_linked_view.LinkedViewTests.test_overview_exports) ... ok
+test_overview_roi_modes (test_linked_view.LinkedViewTests.test_overview_roi_modes) ... ok
+test_roi_bounds_and_export_alignment (test_linked_view.LinkedViewTests.test_roi_bounds_and_export_alignment) ... ok
+test_all_dual_modes_retained (test_panel_size.PanelSizeTests.test_all_dual_modes_retained) ... ok
+test_persistence_and_export (test_panel_size.PanelSizeTests.test_persistence_and_export) ... ok
+test_presets_and_single_view (test_panel_size.PanelSizeTests.test_presets_and_single_view) ... ok
+test_wheel_handler_offscreen (test_panel_size.PanelSizeTests.test_wheel_handler_offscreen) ... ok
+test_conflicts_and_common_axes (test_wavelength_dialog.WavelengthTests.test_conflicts_and_common_axes) ... ok
+test_dialog_preflight_once_and_reopen (test_wavelength_dialog.WavelengthTests.test_dialog_preflight_once_and_reopen) ... ok
+test_missing_and_excluded (test_wavelength_dialog.WavelengthTests.test_missing_and_excluded) ... ok
+test_synthetic_series_and_lab (test_wavelength_dialog.WavelengthTests.test_synthetic_series_and_lab) ... ok
+test_wider_waterfall (test_wavelength_dialog.WavelengthTests.test_wider_waterfall) ... ok
+test_exact_page_and_labels (test_export_layout.ExportLayoutTests.test_exact_page_and_labels) ... ok
+test_impossible_size_reports_error (test_export_layout.ExportLayoutTests.test_impossible_size_reports_error) ... ok
+test_select_all (test_export_layout.ExportLayoutTests.test_select_all) ... ok
+test_trim_bounds_and_border (test_export_layout.ExportLayoutTests.test_trim_bounds_and_border) ... ok
+test_excluded_and_single_pattern_exception (test_temperature_dialog.TemperatureTests.test_excluded_and_single_pattern_exception) ... ok
+test_invalid_and_atomic (test_temperature_dialog.TemperatureTests.test_invalid_and_atomic) ... ok
+test_missing_after_q_conversion (test_temperature_dialog.TemperatureTests.test_missing_after_q_conversion) ... ok
+test_prompt_once_reopen_and_clear (test_temperature_dialog.TemperatureTests.test_prompt_once_reopen_and_clear) ... ok
+test_refresh_preflight_order (test_temperature_dialog.TemperatureTests.test_refresh_preflight_order) ... ok
+test_synthetic_series_then_gdf (test_temperature_dialog.TemperatureTests.test_synthetic_series_then_gdf) ... ok
+test_ignores_roi_toolbar_and_nonleft_click (test_heatmap_selection.HeatmapSelectionTests.test_ignores_roi_toolbar_and_nonleft_click) ... ok
+test_interpolated_detail_click_and_measurement_rows (test_heatmap_selection.HeatmapSelectionTests.test_interpolated_detail_click_and_measurement_rows) ... ok
+test_optional_waterfall_title (test_heatmap_selection.HeatmapSelectionTests.test_optional_waterfall_title) ... ok
+test_selects_original_table_row_all_heatmap_modes (test_heatmap_selection.HeatmapSelectionTests.test_selects_original_table_row_all_heatmap_modes) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 19.550s
+
+OK
+test_confirm_unit (test_renamer.RenamerTests.test_confirm_unit) ... ok
+test_duplicate_log (test_renamer.RenamerTests.test_duplicate_log) ... ok
+test_duplicate_pattern (test_renamer.RenamerTests.test_duplicate_pattern) ... ok
+test_exact_match_and_copy (test_renamer.RenamerTests.test_exact_match_and_copy) ... ok
+test_numeric_only (test_renamer.RenamerTests.test_numeric_only) ... ok
+test_synthetic_batch (test_renamer.RenamerTests.test_synthetic_batch) ... ok
+test_unit_and_precision (test_renamer.RenamerTests.test_unit_and_precision) ... ok
+test_unmatched (test_renamer.RenamerTests.test_unmatched) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK

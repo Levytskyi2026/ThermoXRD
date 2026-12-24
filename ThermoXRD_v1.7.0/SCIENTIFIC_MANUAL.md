@@ -1,0 +1,49 @@
+# ThermoXRD scientific manual
+
+## Import and metadata
+
+Use Import files/folder or the synthetic examples. Files may contain two numeric columns (2θ, intensity) or three (2θ, intensity, reported intensity uncertainty), whitespace/comma/semicolon separators, common leading headers and decimal-point scientific notation. GDF supports the tested G670 text layout: angle start/end/step immediately before the scan-settings line, control lines 3 and 1, one intensity per line; PRO supports start/step first, whitespace-separated intensities, terminal E. Other vendor variants are not verified. Unsupported formats fail rather than guess. GDF/PRO uncertainties are unavailable (NaN). Equivalent same-stem profiles are not duplicated.
+
+Temperature may be read from explicit filename suffixes such as 25K_synthetic.xy or Sample_-20C.dat. Assign missing absolute temperature and K/C in Data. Use Ctrl+A or Select all for bulk metadata changes. Click a heatmap row to select and reveal the corresponding measured file; interpolated rows select the nearest actual pattern. A lone unassigned profile can be viewed in Pattern mode. Never assume room temperature or wavelength. The program prompts for missing or incompatible wavelength/temperature metadata. Different instruments require a common coordinate, not original 2θ.
+
+## Coordinates and numerical policy
+
+K = °C + 273.15; Q = 4π sin(θ)/λ; d = 2π/Q; converted 2θ = 2 asin(Q λref / 4π). Impossible angular conversions are masked; d=∞ is omitted. No Lorentz/polarization, absorption, instrument broadening or flux corrections are performed. Normalization (raw, peak maximum or trapezoidal area in the displayed coordinate) does not make different instruments quantitatively equivalent. Multipliers apply after normalization.
+
+Matching grids are kept exactly at default resolution. Different grids are resampled linearly on a uniform union grid; no extrapolation beyond each measured x range. Internal gaps represented by NaNs remain masked, but large gaps between consecutive finite x points are linearly bridged. Set a custom grid point count for finer/coarser data. Temperature mode sorts by absolute temperature; measured bands have midpoint boundaries, and do not signify extra measurements. True temperature interpolation is off by default. When enabled, it is linear, preserves measured rows, and can blank separations exceeding Max T gap. Repeated temperatures require measurement-index mode, preserving acquisition order and heating/cooling scans. No averaging of repeated scans.
+
+Log scale masks nonpositive values; square root masks negative values. These choices do not change raw data. Raw source bytes are retained in projects; processed exports are separate files. Uncertainty bands scale with the intensity multiplier/normalization denominator; uncertainty in the denominator is not propagated. Matrix export does not interpolate uncertainty.
+
+## Visualization
+
+- Palette: move intensity boundary sliders or enter precise values; choose a visual gradient or custom multiple stops using native color chooser and HEX/RGB, endpoint colors, under/over/missing colors, reversal and discrete colors.
+- Grid: independently style horizontal/vertical major/minor lines, spacing, origin, width, opacity and style. Format text, frame and ticks; use scientific intensity styles.
+- Marks: reference lines, regions and annotations. Coordinates use current units. Review them after conversion; they are not transformed automatically.
+- View modes: heatmap; heatmap + selected pattern with shared X-axis and uncertainty; overview plus ROI detail, ROI pattern, offset cascade or waterfall; pattern alone. Draw box selects X and temperature bounds, Select X range selects horizontal range, Clear range resets. Disable pan/zoom before ROI selection.
+- Tracking lines denote the magnified region. Lower panel: scroll wheel over the plot to resize by five percentage points, 25–75%; Reset panel size restores automatic split. Axes > Panel layout permits exact percentage. Waterfall: measured native X coordinates, measured temperature (or measurement index), intensity. Offset cascade uses successive offsets, not a physical temperature axis. No uncertainty bands in cascade/waterfall; use individual patterns. Marks controls width factor, viewing angles, projection, stride and title (blank by default). Camera rotation is saved; ordinary toolbar pan/zoom is not copied into export. Use explicit Axes limits for reproducible figures.
+
+## Mathematical notation (LaTeX-style MathText)
+
+Enter literal text below in the title, axis/colorbar labels or annotations. Dollar signs delimit math. This is Matplotlib MathText, not a full TeX engine; no separate LaTeX installation is required.
+
+| Intended notation | Text to enter |
+|---|---|
+| LaRhC₂ | `LaRhC$_2$` |
+| La₁₋ₓSrₓ | `La$_{1-x}$Sr$_x$` |
+| Q (Å⁻¹) | `Q ($\mathrm{\AA}^{-1}$)` |
+| d (Å) | `d ($\mathrm{\AA}$)` |
+| 10⁵ | `$10^5$` |
+| T with subscript c | `T$_c$` |
+| Cu Kα₁ | `Cu K$\alpha_1$` |
+| 2θ (°) | `$2\theta$ (°)` |
+| λ = 0.61996 Å | `$\lambda = 0.61996\,\mathrm{\AA}$` |
+
+For multi-character subscripts and superscripts use `_{}` and `^{}`. Font fallbacks are used when the requested font is missing; MathText glyphs may differ in style from surrounding ordinary text. No proprietary font is included.
+
+## Export and project storage
+
+Configure physical width/height and DPI, then Save image. PNG/TIFF/SVG/PDF/EPS/JPEG supported. The heatmap is rasterized in vector exports; ordinary axes and text remain vector. SVG preserves ordinary editable text, which requires the relevant font on the target system; PDF and EPS embed supported subsets. EPS cannot represent partial opacity; JPEG cannot be transparent. Border is adjustable in millimetres. Trim off preserves dimensions; trim on changes them intentionally. Export checks measured text bounds and reports impossibly small layouts. Compact 3D plots use reduced tick density; for large fonts or extreme camera angles use taller figures. Inspect final exports. Preserve unmodified original bytes in project files or export processed numerical data separately. Presets store reusable visualization preferences, not experimental coordinate limits and annotations.
+
+## Limitations
+
+This is scientific visualization software, not a certified quantitative diffraction analysis or refinement tool. No automated peak tracking, phase identification, uncertainty propagation through grid interpolation or instrument corrections are implemented. Text styling includes font, size, color, weight, italic, rotation and MathText but not underline, arbitrary background borders, or fully independent tick label axis styles. Annotations use numeric positioning. Very large datasets and high-DPI exports can be slow. Native compiled builds and all OS/font/driver combinations are not independently validated; check output and preserve original data.
