@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use ThermoXRD in your research, please cite the software. The related technical report is listed under references."
+message: "If you use ThermoXRD in your research, please cite the software."
 title: ThermoXRD
 type: software
 authors:
@@ -7,7 +7,7 @@ authors:
     given-names: Volodymyr
     affiliation: "Institute of Experimental Physics, TU Bergakademie Freiberg, Germany"
     orcid: "https://orcid.org/0000-0003-0874-8833"
-version: "1.7.0"
+version: "1.8.2"
 license: MIT
 abstract: "Desktop software for visualization and publication-quality presentation of temperature-dependent powder X-ray diffraction measurements."
 keywords:
@@ -22,7 +22,6 @@ references:
     authors:
       - family-names: Levytskyi
         given-names: Volodymyr
-        affiliation: "Institute of Experimental Physics, TU Bergakademie Freiberg, Germany"
         orcid: "https://orcid.org/0000-0003-0874-8833"
     year: 2026
     month: 12
