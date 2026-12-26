@@ -1,3 +1,32 @@
+# 1.8.3 — stable (2026-12-26)
+
+- Resizable lower panels and automatic intensity scaling for individual patterns; adjustable manual intensity bounds and reset camera. Mouse-resizable ROI selection automatically highlights eligible files while manually selected subsets control lower cascade/waterfall curves independently. Direct tracking lines attach to projected 3D geometry with text clearance. Curve labels can use temperature, filename or custom text and mathematical notation. Independent X-axis title spacing and improved rotated tick/title positioning.
+- Author confirmed Windows and WSL2 Ubuntu operation. 100 automated tests passed.
+
+## Development history
+
+# 1.8.3 — test candidate 6 direct-connectors revision
+
+- Direct waterfall connectors track rendered axis/grid vertices and avoid text; the default X-axis title clearance is now 5 pt.
+
+- UI-only cleanup: removed Edit box and Move box buttons and updated ROI guidance. Resizing, selection, data processing and export behavior remain unchanged.
+
+- Independent adjustable 3D X-title clearance from projected tick labels, including on rotation and export.
+- Optional direct curve labels (automatic series value, filename or custom text), endpoint, size, spacing and label stride. Custom text is independent of sample/series metadata and stored in projects.
+
+- ROI membership automatically highlights all eligible measured files; persistent pale-blue row marks distinguish ROI membership from the manually highlighted subset. Selection does not change the overview heatmap.
+- Three new regression tests per application for selection, reordering/restoration and narrow-box movement.
+- Projected tick-label spacing and collision avoidance: retain chemical formulas, stagger crowded labels, and omit only crowded numerical labels when necessary.
+- Optional manual curve selection from highlighted file-table rows in ROI cascade/waterfall; overview remains unchanged, selection is included in exported figures and projects.
+- Existing ROI rectangles can be resized at their corners/edges or moved with the mouse; edit handles persist across overview redraws and are excluded from exports.
+- Waterfall titles follow their projected axes, with measured tick-label clearance shared by preview and export. Optional 3D title gap in points. Long title wrapping; independent series/intensity titles; decimal X/series tick formatting.
+- Standalone Pattern mode uses visible-range Y-axis autoscaling and the same manual intensity locks as linked patterns. Toolbar navigation refits Y after changing the visible range.
+- One-click Reset 3D view: restore the default camera without altering ROI, axis limits or panel sizing.
+- Responsive lower 3D panel fitting; optional previous square projection.
+- Visible-range intensity autoscaling for linked/ROI patterns, including uncertainties.
+- Manual lower intensity bounds and lock/auto-scale actions for pattern, cascade and waterfall.
+- Project/preset persistence and new regression tests.
+
 # Release notes
 
 ## 1.8.2 — stable source release

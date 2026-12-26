@@ -63,3 +63,15 @@ Configure physical width/height and DPI, then Save image. Choose the desired for
 ## Limitations
 
 This is scientific visualization software, not a certified quantitative diffraction analysis or refinement tool. No automated peak tracking, phase identification, uncertainty propagation through grid interpolation or instrument corrections are implemented. Text styling includes font, size, color, weight, italic, rotation and MathText but not underline, arbitrary background borders, or fully independent tick label axis styles. Annotations use numeric positioning. Very large datasets and high-DPI exports can be slow. Native compiled builds and all OS/font/driver combinations are not independently validated; check output and preserve original data.
+
+
+## Lower-panel fitting in the test update
+
+See [LOWER_PANEL_UPDATE.md](LOWER_PANEL_UPDATE.md) for scientific interpretation, autoscaling, locking and export instructions.
+
+
+## Changes in stable 1.8.3
+
+Resizable lower panels and automatic intensity scaling for individual patterns; adjustable manual intensity bounds and reset camera. Mouse-resizable ROI selection automatically highlights eligible files while manually selected subsets control lower cascade/waterfall curves independently. Direct tracking lines attach to projected 3D geometry with text clearance. Curve labels can use temperature, filename or custom text and mathematical notation. Independent X-axis title spacing and improved rotated tick/title positioning.
+
+See [LOWER_PANEL_UPDATE.md](LOWER_PANEL_UPDATE.md) for precise controls, ROI selection, curve labels, connectors, intensity bounds and exact-size export.

@@ -1,36 +1,23 @@
-# ThermoXRD v1.8.2 — Stable source release
+# ThermoXRD v1.8.3 — stable release
 
-ThermoXRD is an open-source Python desktop program for visualization of temperature-dependent powder X-ray diffraction (PXRD) data and preparation of publication-quality scientific figures.
+Released 26 December 2026 (author-confirmed on Windows and Ubuntu/WSL2). MIT license.
 
-## Changes since v1.7.0
+## What is new
 
-- Sort diffraction files by clicking table column headings, including numerical temperature sorting in Kelvin.
-- Updated Batch Renamer: exact filename matching and numeric-ID/regular-expression matching, presets, contextual help, preview and byte-preserving copies.
-- 300 DPI default export resolution, with 150, 300, 600 and 1200 DPI shortcuts and custom DPI.
-- TIFF: lossless LZW (default) or Deflate compression; RGB, RGBA and grayscale modes; uncompressed and optional lossy JPEG modes.
-- EPS: lossless Flate/ASCII85 compression of embedded raster images by default; vector axes, text and curves retained; standard uncompressed EPS available.
-- TIFF raw pixel-size estimate and EPS full-canvas RGB equivalent before export; actual file size after export.
-- Original temperature-focused scientific functionality and project compatibility retained. Pressure, arbitrary property and categorical series workflows are reserved for the independent VarXRD project.
+Resizable lower panels and automatic intensity scaling for individual patterns; adjustable manual intensity bounds and reset camera. Mouse-resizable ROI selection automatically highlights eligible files while manually selected subsets control lower cascade/waterfall curves independently. Direct tracking lines attach to projected 3D geometry with text clearance. Curve labels can use temperature, filename or custom text and mathematical notation. Independent X-axis title spacing and improved rotated tick/title positioning.
 
-## Export format fix
+- ROI Edit box and Move box buttons removed; drawing and mouse resizing retained.
+- PNG, TIFF, SVG, PDF, EPS and JPEG; configurable DPI and physical page size. Original data retained in projects; numerical exports unchanged.
+- Documentation, synthetic demonstration figures, Batch Renamer, launchers and local build scripts included.
 
-Choose the file format before the native filename dialog. The selected format dictates the extension and encoder; correction of an incorrect extension requires confirmation. This addresses the VarXRD WSL PNG-default issue while preserving Windows compatibility.
+## Validation
 
-## Verification
+100 automated tests passed for the approved candidate; 18 additional actual-data format/resolution tests for the final update (see ROI_VALIDATION.md); historical checks remain documented. The author confirmed both Windows and WSL2 Ubuntu. Independent native executable compilation has not been performed.
 
-On 25 December 2026, Dr. Volodymyr Levytskyi confirmed successful hands-on operation on Windows and WSL2 Ubuntu. All 73 automated checks passed for the corrected build. Lossless TIFF pixel preservation and pixel-identical EPS rendering in Ghostscript at 300 DPI were verified on synthetic datasets. The previous author-tested version is retained; the author approved the corrective patch on 25 December 2026.
+## Citation
 
-This release provides Python source, launchers, local executable build scripts, documentation, tests, synthetic examples and the updated Batch Renamer. No precompiled or signed executable is included. Native executable compilation has not been independently validated.
+Levytskyi, V. (2026). ThermoXRD (version 1.8.3) [Computer software]. Related technical report: https://doi.org/10.13140/RG.2.2.31245.17120. The DOI identifies the technical report, not a software DOI. No experimental data are distributed.
 
 ## Installation
 
-- Windows: extract the Windows source ZIP and run `Install_and_Run.bat`. See README.md for requirements and optional local executable compilation.
-- Linux/WSL2 Ubuntu: extract the Linux source TAR.GZ and follow README_WSL2.md. Use `bash install.sh` and `bash launch.sh`.
-
-Older projects retain their saved export DPI. Set 300 DPI in the Export tab if desired.
-
-## Attribution and data
-
-Author: Dr. Volodymyr Levytskyi, Institut für Experimentelle Physik, TU Bergakademie Freiberg, Germany. ORCID: https://orcid.org/0000-0003-0874-8833. MIT license. OpenAI ChatGPT was used as an AI-assisted development tool; see DEVELOPMENT.md and ACKNOWLEDGMENTS.md. All distributed examples and illustrations are synthetic, with no private experimental data.
-
-The revised software technical report accompanies this version. The previously published report DOI (10.13140/RG.2.2.31245.17120) identifies the earlier report, not this software release; no new DOI is asserted.
+Extract the Windows ZIP and run Install_and_Run.bat; Linux/WSL2: see README_WSL2.md, then bash install.sh and bash launch.sh.

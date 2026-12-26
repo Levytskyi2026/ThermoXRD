@@ -11,3 +11,6 @@ See ACKNOWLEDGMENTS.md for assistance and facilities. The original experimental 
 The focused ThermoXRD v1.8.1 build retains the publicly released temperature visualization engine with new sorting and renamer functionality. VarXRD is derived from the same project but has independent release identity and broader series modes. On 25 December 2026, Dr. Volodymyr Levytskyi confirmed successful hands-on operation of ThermoXRD v1.8.1 on both Windows and WSL2 Ubuntu. All 67 automated tests passed. Only documentation and packaging were finalized after this confirmation; application code was not modified.
 
 After the above author test, a WSL export issue was reported for VarXRD v1.0.1; Windows worked correctly. ThermoXRD v1.8.2 uses an explicit export-format selector before the save dialog instead of a fixed PNG default. The patch has automated regression coverage; the author approved the corrective release on 25 December 2026.
+
+
+On 26 December 2026 the author confirmed successful hands-on operation of ThermoXRD 1.8.3 on Windows and WSL2 Ubuntu. All 100 automated tests passed for the approved candidate. Current release changes are limited to release identifiers, documentation, synthetic illustrations and packaging; the approved core is unchanged. No independent native executable compilation was performed.

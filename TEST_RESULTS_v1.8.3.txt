@@ -1,0 +1,122 @@
+ThermoXRD 1.8.3 stable — author confirmed Windows and Ubuntu/WSL2 operation on 26 December 2026. Approved candidate logs below; packaging-only updates do not alter core code. Independent native executable compilation remains unverified.
+
+ThermoXRD 1.8.3 (TEST6 direct-connectors revision) — 26 December 2026
+100 automated tests passed (including 10 renamer tests). 18 additional actual private-data exports passed.
+Linux headless Agg; Python 3.12.16, Matplotlib 3.10.8, NumPy 2.3.5, Pillow 13.0.0.
+Not a native Windows or interactive WSL2 test.
+
+test_celsius_mixed_and_conversion (test_core.ThermoTests.test_celsius_mixed_and_conversion) ... ok
+test_export_formats_and_matrix (test_core.ThermoTests.test_export_formats_and_matrix) ... The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+ok
+test_interpolation (test_core.ThermoTests.test_interpolation) ... ok
+test_negative_mask (test_core.ThermoTests.test_negative_mask) ... ok
+test_palettes (test_core.ThermoTests.test_palettes) ... ok
+test_project_bytes (test_core.ThermoTests.test_project_bytes) ... ok
+test_synthetic_examples (test_core.ThermoTests.test_synthetic_examples) ... ok
+test_exact_profiles (test_lab_formats.LaboratoryFormats.test_exact_profiles) ... ok
+test_incomplete_gdf (test_lab_formats.LaboratoryFormats.test_incomplete_gdf) ... ok
+test_incomplete_pro (test_lab_formats.LaboratoryFormats.test_incomplete_pro) ... ok
+test_mixed_lab_and_synchrotron (test_lab_formats.LaboratoryFormats.test_mixed_lab_and_synchrotron) ... ok
+test_project_keeps_original_formats (test_lab_formats.LaboratoryFormats.test_project_keeps_original_formats) ... ok
+test_temperature_recognition (test_lab_formats.LaboratoryFormats.test_temperature_recognition) ... ok
+test_unassigned_single_pattern (test_lab_formats.LaboratoryFormats.test_unassigned_single_pattern) ... ok
+test_alignment_with_colorbar (test_linked_view.LinkedViewTests.test_alignment_with_colorbar) ... ok
+test_angstrom_mathtext (test_linked_view.LinkedViewTests.test_angstrom_mathtext) ... ok
+test_cascade_empty_and_exports (test_linked_view.LinkedViewTests.test_cascade_empty_and_exports) ... ok
+test_direct_waterfall_connectors (test_linked_view.LinkedViewTests.test_direct_waterfall_connectors) ... ok
+test_fast_artist_reuse_and_zoom (test_linked_view.LinkedViewTests.test_fast_artist_reuse_and_zoom) ... ok
+test_intensity_formats (test_linked_view.LinkedViewTests.test_intensity_formats) ... ok
+test_irregular_temperature_preview_and_mask (test_linked_view.LinkedViewTests.test_irregular_temperature_preview_and_mask) ... ok
+test_mouse_drag_selectors_offscreen (test_linked_view.LinkedViewTests.test_mouse_drag_selectors_offscreen) ... ok
+test_native_roi_cascade_waterfall (test_linked_view.LinkedViewTests.test_native_roi_cascade_waterfall) ... ok
+test_overview_exports (test_linked_view.LinkedViewTests.test_overview_exports) ... ok
+test_overview_roi_modes (test_linked_view.LinkedViewTests.test_overview_roi_modes) ... ok
+test_roi_bounds_and_export_alignment (test_linked_view.LinkedViewTests.test_roi_bounds_and_export_alignment) ... ok
+test_all_dual_modes_retained (test_panel_size.PanelSizeTests.test_all_dual_modes_retained) ... ok
+test_persistence_and_export (test_panel_size.PanelSizeTests.test_persistence_and_export) ... ok
+test_presets_and_single_view (test_panel_size.PanelSizeTests.test_presets_and_single_view) ... ok
+test_wheel_handler_offscreen (test_panel_size.PanelSizeTests.test_wheel_handler_offscreen) ... ok
+test_exports (test_lower_autofit.LowerAutofitTests.test_exports) ... ok
+test_manual_limits_persist_and_do_not_change_colour_scale (test_lower_autofit.LowerAutofitTests.test_manual_limits_persist_and_do_not_change_colour_scale) ... ok
+test_selected_pattern_roi_and_errors (test_lower_autofit.LowerAutofitTests.test_selected_pattern_roi_and_errors) ... ok
+test_toolbar_shared_zoom_and_boundary_intersection (test_lower_autofit.LowerAutofitTests.test_toolbar_shared_zoom_and_boundary_intersection) ... ok
+test_waterfall_fills_slot_and_refits_on_window_resize (test_lower_autofit.LowerAutofitTests.test_waterfall_fills_slot_and_refits_on_window_resize) ... ok
+test_pending_render_not_marked_current (test_camera_reset.CameraResetTests.test_pending_render_not_marked_current) ... ok
+test_reset_live_waterfall_preserves_plot (test_camera_reset.CameraResetTests.test_reset_live_waterfall_preserves_plot) ... ok
+test_store_defaults_without_waterfall (test_camera_reset.CameraResetTests.test_store_defaults_without_waterfall) ... ok
+test_explicit_xrange_selection_and_uncertainty (test_standalone_autoscale.StandaloneAutoscaleTests.test_explicit_xrange_selection_and_uncertainty) ... ok
+test_full_range_changes_with_native_scan (test_standalone_autoscale.StandaloneAutoscaleTests.test_full_range_changes_with_native_scan) ... ok
+test_lock_current_manual_and_reset (test_standalone_autoscale.StandaloneAutoscaleTests.test_lock_current_manual_and_reset) ... ok
+test_no_data_in_view (test_standalone_autoscale.StandaloneAutoscaleTests.test_no_data_in_view) ... ok
+test_zoom_and_history (test_standalone_autoscale.StandaloneAutoscaleTests.test_zoom_and_history) ... ok
+test_export_renderer_and_bounds (test_waterfall_titles.WaterfallTitleTests.test_export_renderer_and_bounds) ... The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+ok
+test_long_titles_and_tick_formats (test_waterfall_titles.WaterfallTitleTests.test_long_titles_and_tick_formats) ... ok
+test_projected_tick_labels_do_not_overlap (test_waterfall_titles.WaterfallTitleTests.test_projected_tick_labels_do_not_overlap) ... ok
+test_title_alignment_rotation_and_clearance (test_waterfall_titles.WaterfallTitleTests.test_title_alignment_rotation_and_clearance) ... ok
+test_conflicts_and_common_axes (test_wavelength_dialog.WavelengthTests.test_conflicts_and_common_axes) ... ok
+test_dialog_preflight_once_and_reopen (test_wavelength_dialog.WavelengthTests.test_dialog_preflight_once_and_reopen) ... ok
+test_missing_and_excluded (test_wavelength_dialog.WavelengthTests.test_missing_and_excluded) ... ok
+test_synthetic_series_and_lab (test_wavelength_dialog.WavelengthTests.test_synthetic_series_and_lab) ... ok
+test_wider_waterfall (test_wavelength_dialog.WavelengthTests.test_wider_waterfall) ... ok
+test_exact_page_and_labels (test_export_layout.ExportLayoutTests.test_exact_page_and_labels) ... ok
+test_impossible_size_reports_error (test_export_layout.ExportLayoutTests.test_impossible_size_reports_error) ... ok
+test_select_all (test_export_layout.ExportLayoutTests.test_select_all) ... ok
+test_trim_bounds_and_border (test_export_layout.ExportLayoutTests.test_trim_bounds_and_border) ... ok
+test_excluded_and_single_pattern_exception (test_temperature_dialog.TemperatureTests.test_excluded_and_single_pattern_exception) ... ok
+test_invalid_and_atomic (test_temperature_dialog.TemperatureTests.test_invalid_and_atomic) ... ok
+test_missing_after_q_conversion (test_temperature_dialog.TemperatureTests.test_missing_after_q_conversion) ... ok
+test_prompt_once_reopen_and_clear (test_temperature_dialog.TemperatureTests.test_prompt_once_reopen_and_clear) ... ok
+test_refresh_preflight_order (test_temperature_dialog.TemperatureTests.test_refresh_preflight_order) ... ok
+test_synthetic_series_then_gdf (test_temperature_dialog.TemperatureTests.test_synthetic_series_then_gdf) ... ok
+test_auto_roi_membership_and_independent_manual_subset (test_heatmap_selection.HeatmapSelectionTests.test_auto_roi_membership_and_independent_manual_subset) ... ok
+test_curve_annotations_and_x_title_gap (test_heatmap_selection.HeatmapSelectionTests.test_curve_annotations_and_x_title_gap) ... ok
+test_draw_resize_move_existing_roi (test_heatmap_selection.HeatmapSelectionTests.test_draw_resize_move_existing_roi) ... ok
+test_ignores_roi_toolbar_and_nonleft_click (test_heatmap_selection.HeatmapSelectionTests.test_ignores_roi_toolbar_and_nonleft_click) ... ok
+test_interpolated_detail_click_and_measurement_rows (test_heatmap_selection.HeatmapSelectionTests.test_interpolated_detail_click_and_measurement_rows) ... ok
+test_manual_selection_project_and_structure_cache (test_heatmap_selection.HeatmapSelectionTests.test_manual_selection_project_and_structure_cache) ... ok
+test_manual_table_selection_for_roi_curves (test_heatmap_selection.HeatmapSelectionTests.test_manual_table_selection_for_roi_curves) ... ok
+test_move_mode_narrow_box (test_heatmap_selection.HeatmapSelectionTests.test_move_mode_narrow_box) ... ok
+test_move_roi_clamps_without_changing_size (test_heatmap_selection.HeatmapSelectionTests.test_move_roi_clamps_without_changing_size) ... ok
+test_optional_waterfall_title (test_heatmap_selection.HeatmapSelectionTests.test_optional_waterfall_title) ... ok
+test_restore_and_reorder_roi_selection (test_heatmap_selection.HeatmapSelectionTests.test_restore_and_reorder_roi_selection) ... ok
+test_roi_editor_updates_other_overview_panels (test_heatmap_selection.HeatmapSelectionTests.test_roi_editor_updates_other_overview_panels) ... ok
+test_selects_original_table_row_all_heatmap_modes (test_heatmap_selection.HeatmapSelectionTests.test_selects_original_table_row_all_heatmap_modes) ... ok
+test_numeric_and_natural_sort (test_focused.FocusedTests.test_numeric_and_natural_sort) ... ok
+test_scope_and_project (test_focused.FocusedTests.test_scope_and_project) ... ok
+test_table_handler (test_focused.FocusedTests.test_table_handler) ... ok
+test_defaults_estimate (test_tiff_export.CompressionTests.test_defaults_estimate) ... ok
+test_eps_lossless_streams (test_tiff_export.CompressionTests.test_eps_lossless_streams) ... ok
+test_eps_vector_unchanged_and_unknown_block (test_tiff_export.CompressionTests.test_eps_vector_unchanged_and_unknown_block) ... ok
+test_invalid_settings (test_tiff_export.CompressionTests.test_invalid_settings) ... ok
+test_tiff_lossless_tags_and_pixels (test_tiff_export.CompressionTests.test_tiff_lossless_tags_and_pixels) ... ok
+test_tiff_modes (test_tiff_export.CompressionTests.test_tiff_modes) ... ok
+test_actual_export_file_signatures_after_wrong_suffix (test_export_format.ExportFormatTests.test_actual_export_file_signatures_after_wrong_suffix) ... ok
+test_cancellation (test_export_format.ExportFormatTests.test_cancellation) ... ok
+test_linux_wrong_png_extension_corrected (test_export_format.ExportFormatTests.test_linux_wrong_png_extension_corrected) ... ok
+test_names_and_aliases (test_export_format.ExportFormatTests.test_names_and_aliases) ... ok
+test_overwrite_of_corrected_path_requires_confirmation (test_export_format.ExportFormatTests.test_overwrite_of_corrected_path_requires_confirmation) ... ok
+test_selected_format_controls_native_dialog (test_export_format.ExportFormatTests.test_selected_format_controls_native_dialog) ... ok
+
+----------------------------------------------------------------------
+Ran 90 tests in 74.077s
+
+OK
+EPS: 89,573 vs 11,404,477 bytes (lossless)
+TIFF 5: 1,020,552 vs 9,033,567 bytes (lossless)
+TIFF 8: 190,388 vs 9,033,567 bytes (lossless)
+test_confirm_unit (test_renamer.RenamerTests.test_confirm_unit) ... ok
+test_duplicate_log (test_renamer.RenamerTests.test_duplicate_log) ... ok
+test_duplicate_pattern (test_renamer.RenamerTests.test_duplicate_pattern) ... ok
+test_exact_match_and_copy (test_renamer.RenamerTests.test_exact_match_and_copy) ... ok
+test_full_filename_duplicate_and_no_numeric_fallback (test_renamer.RenamerTests.test_full_filename_duplicate_and_no_numeric_fallback) ... ok
+test_full_filenames (test_renamer.RenamerTests.test_full_filenames) ... ok
+test_numeric_only (test_renamer.RenamerTests.test_numeric_only) ... ok
+test_synthetic_batch (test_renamer.RenamerTests.test_synthetic_batch) ... ok
+test_unit_and_precision (test_renamer.RenamerTests.test_unit_and_precision) ... ok
+test_unmatched (test_renamer.RenamerTests.test_unmatched) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.011s
+
+OK

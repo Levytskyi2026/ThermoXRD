@@ -8,8 +8,8 @@ Download the Linux source archive to Windows. If it is in the usual Windows Down
 
 ```bash
 cd ~
-tar -xzf "/mnt/c/Users/YOUR_WINDOWS_USERNAME/Downloads/ThermoXRD_v1.8.2_Stable_Linux_WSL2_Source.tar.gz"
-cd ~/ThermoXRD_v1.8.2
+tar -xzf "/mnt/c/Users/YOUR_WINDOWS_USERNAME/Downloads/ThermoXRD_v1.8.3_Stable_Linux_WSL2_Source.tar.gz"
+cd ~/ThermoXRD_v1.8.3
 ```
 
 If already extracted in your Linux home directory, just use the last command. Confirm that `ls` shows app.py, install.sh and requirements.txt. Keep the installation on the Linux filesystem rather than creating a virtual environment on /mnt/c.
@@ -33,7 +33,7 @@ python3 -m venv .venv
 .venv/bin/python app.py
 ```
 
-Internet access is required for initial package installation. The software runs locally after installation. Subsequent launch: `cd ~/ThermoXRD_v1.8.2 && bash launch.sh`.
+Internet access is required for initial package installation. The software runs locally after installation. Subsequent launch: `cd ~/ThermoXRD_v1.8.3 && bash launch.sh`.
 
 ## Batch Renamer, desktop icons, Linux build and tests
 
